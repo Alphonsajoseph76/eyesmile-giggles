@@ -1,0 +1,452 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Coorg Institute of Technology</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7f6;
+    color:#222;
+}
+
+/* NAVBAR */
+nav{
+    background:#063b2b;
+    color:white;
+    padding:12px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#e4b84a;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#e4b84a;
+}
+
+/* HERO */
+.hero{
+    min-height:420px;
+    padding:70px 8%;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(120deg,#063b2b,#0a6949);
+    color:white;
+}
+
+.hero-content{
+    max-width:650px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero h1 span{
+    color:#e4b84a;
+}
+
+.hero p{
+    font-size:16px;
+    line-height:1.6;
+    margin-bottom:22px;
+    color:#e1ebe7;
+}
+
+.btn{
+    display:inline-block;
+    padding:11px 20px;
+    background:#e4b84a;
+    color:#222;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+    font-size:14px;
+}
+
+/* SECTIONS */
+section{
+    padding:55px 7%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.title h2{
+    color:#063b2b;
+    font-size:30px;
+    margin-bottom:7px;
+}
+
+.title p{
+    color:#777;
+    font-size:14px;
+}
+
+/* ABOUT */
+.about{
+    max-width:900px;
+    margin:auto;
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h3{
+    color:#063b2b;
+    font-size:24px;
+    margin-bottom:12px;
+}
+
+.about-text p{
+    color:#555;
+    line-height:1.7;
+    font-size:14px;
+}
+
+.about-card{
+    flex:0 0 250px;
+    padding:35px 20px;
+    text-align:center;
+    background:#063b2b;
+    color:white;
+    border-radius:10px;
+}
+
+.about-card div{
+    font-size:50px;
+}
+
+/* COURSES */
+.courses{
+    background:#edf4f0;
+}
+
+.course-grid{
+    max-width:950px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.course{
+    background:white;
+    padding:22px;
+    border-radius:8px;
+    box-shadow:0 3px 12px #0001;
+}
+
+.course h3{
+    color:#063b2b;
+    font-size:17px;
+    margin-bottom:8px;
+}
+
+.course p{
+    color:#666;
+    font-size:13px;
+    line-height:1.5;
+}
+
+.icon{
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+/* CTA */
+.cta{
+    text-align:center;
+    background:#063b2b;
+    color:white;
+}
+
+.cta h2{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.cta p{
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+/* FOOTER */
+footer{
+    background:#02251a;
+    color:white;
+    text-align:center;
+    padding:25px 10px;
+}
+
+footer h3{
+    color:#e4b84a;
+    margin-bottom:8px;
+}
+
+footer p{
+    color:#b8c9c2;
+    font-size:13px;
+    line-height:1.6;
+}
+
+.copy{
+    margin-top:15px;
+    padding-top:12px;
+    border-top:1px solid #ffffff22;
+    font-size:12px;
+    color:#899b94;
+}
+
+/* MOBILE */
+@media(max-width:700px){
+
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    nav ul{
+        gap:12px;
+    }
+
+    .hero{
+        text-align:center;
+        min-height:380px;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .about{
+        flex-direction:column;
+    }
+
+    .about-card{
+        width:100%;
+    }
+
+    .course-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">C<span>I</span>T</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>
+            Coorg Institute of <span>Technology</span>
+        </h1>
+
+        <p>
+            Welcome to CIT — empowering students through
+            quality technical education, innovation and
+            professional skills.
+        </p>
+
+        <a href="#courses" class="btn">View Courses</a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about">
+
+    <div class="title">
+        <h2>About CIT</h2>
+        <p>Excellence in technical education</p>
+    </div>
+
+    <div class="about">
+
+        <div class="about-text">
+
+            <h3>Coorg Institute of Technology</h3>
+
+            <p>
+                Established in 1999, CIT is located at Ponnampet,
+                Kodagu, Karnataka. The institute provides quality
+                technical education with a focus on knowledge,
+                innovation and career development.
+            </p>
+
+        </div>
+
+        <div class="about-card">
+            <div>🎓</div>
+            <h3>Since 1999</h3>
+            <p>Learning • Innovation • Excellence</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COURSES -->
+<section class="courses" id="courses">
+
+    <div class="title">
+        <h2>Our Courses</h2>
+        <p>Engineering programs at CIT</p>
+    </div>
+
+    <div class="course-grid">
+
+        <div class="course">
+            <div class="icon">💻</div>
+            <h3>Computer Science</h3>
+            <p>
+                Programming, software development and
+                modern computing technologies.
+            </p>
+        </div>
+
+        <div class="course">
+            <div class="icon">📡</div>
+            <h3>Electronics & Communication</h3>
+            <p>
+                Electronics, communication and embedded
+                systems.
+            </p>
+        </div>
+
+        <div class="course">
+            <div class="icon">⚙️</div>
+            <h3>Mechanical Engineering</h3>
+            <p>
+                Design, manufacturing and mechanical
+                engineering systems.
+            </p>
+        </div>
+
+        <div class="course">
+            <div class="icon">🏗️</div>
+            <h3>Civil Engineering</h3>
+            <p>
+                Construction, infrastructure and
+                structural engineering.
+            </p>
+        </div>
+
+        <div class="course">
+            <div class="icon">🤖</div>
+            <h3>AI & Machine Learning</h3>
+            <p>
+                Artificial intelligence and machine
+                learning technologies.
+            </p>
+        </div>
+
+        <div class="course">
+            <div class="icon">🔐</div>
+            <h3>Cyber Security</h3>
+            <p>
+                Network security and secure computing
+                technologies.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+    <h2>Build Your Future With CIT</h2>
+
+    <p>
+        Learn. Innovate. Grow.
+    </p>
+
+    <a href="#contact" class="btn">Contact CIT</a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer id="contact">
+
+    <h3>Coorg Institute of Technology</h3>
+
+    <p>
+        Ponnampet, Kodagu, Karnataka
+    </p>
+
+    <p>
+        📞 +91-95034-49171 &nbsp; | &nbsp;
+        ✉ info@citcoorg.edu.in
+    </p>
+
+    <div class="copy">
+        © 2026 Coorg Institute of Technology
+    </div>
+
+</footer>
+
+</body>
+</html>
+```
